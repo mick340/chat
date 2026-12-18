@@ -1,5 +1,12 @@
 # create-chat-sdk
 
+## 0.9.0
+
+### Minor Changes
+
+- ab7bc00: Create a webhook-only Chat SDK bot with Nuxt by choosing **Nuxt** at the framework prompt or passing `--framework nuxt`. Next.js remains the default.
+- 2b6b6f4: Choose **TanStack Start** at the framework prompt or pass `--framework tanstack-start` to create a webhook-only bot with React, Vite, and Nitro. Next.js remains the default.
+
 ## 0.8.0
 
 ### Minor Changes
